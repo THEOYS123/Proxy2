@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AX AdBlock Companion</title>
+    <style>
+      body { width: 280px; margin: 0; padding: 14px; font-family: system-ui, sans-serif; background: #060B14; color: #F1F5F9; font-size: 12px; }
+      h1 { font-size: 14px; margin: 0 0 8px; }
+      .row { display: flex; justify-content: space-between; align-items: center; margin: 8px 0; }
+      button { width: 100%; padding: 8px; border: 0; border-radius: 6px; font-weight: 600; cursor: pointer; background: #06B6D4; color: #060B14; }
+      button.off { background: #1E293B; color: #CBD5E1; }
+      .muted { color: #94A3B8; font-size: 11px; margin-top: 8px; }
+    </style>
+  </head>
+  <body>
+    <h1>AX AdBlock Companion</h1>
+    <div class="row"><span>Status</span><strong id="status">Enabled</strong></div>
+    <div class="row"><span>Cosmetic elements hidden</span><strong id="hidden">0</strong></div>
+    <button id="toggle">Turn Off</button>
+    <button id="allowSite" class="off" style="margin-top:6px;">Allowlist Current Site</button>
+    <div class="muted">Pairs with AX Proxy Gateway Ultimate 2.0. Load unpacked in chrome://extensions or about:debugging.</div>
+    <script src="popup.js"></script>
+  </body>
+</html>

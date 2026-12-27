@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "AX AdBlock Companion",
+  "version": "2.0.0",
+  "description": "Companion extension for AX Proxy Gateway Ultimate 2.0 providing network request blocking, cosmetic element hiding, per-domain exceptions, and gateway sync.",
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AX AdBlock Companion"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content-cosmetic.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ax_core_rules",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ax-adblock-companion@ax-gateway.local",
+      "strict_min_version": "109.0"
+    }
+  }
+}

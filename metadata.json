@@ -1,0 +1,8 @@
+{
+  "name": "Remix AX Proxy Gateway Ultimate",
+  "description": "Personal cloud internet proxy gateway with HTTP/HTTPS CONNECT, SOCKS4, SOCKS4a, SOCKS5, real-time network monitoring, security enforcement, and optional AX AdBlock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
